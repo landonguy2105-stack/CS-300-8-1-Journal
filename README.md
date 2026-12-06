@@ -53,3 +53,18 @@ I used to just reach for whatever structure I knew best. This project made me ac
 My earlier assignments tended to dump everything into one file. Project Two is more broken up — there's a `Course` struct, a `BinarySearchTree` class, and separate helper functions for parsing the CSV, checking prerequisites, and handling the menu. I left comments on the parts that aren't obvious, like why there's a two-pass file read or how the case-insensitive search works. I also added a destructor and a `Clear()` method so reloading a file doesn't leak memory.
 
 It feels like a small thing, but it makes the code way easier to come back to. If I ever needed to swap the BST for something else, most of the changes would stay inside that one class instead of rewriting the whole program.
+
+**8-2-Journal-Portfolio**
+**CS 255 Module Eight Journal**
+
+**DriverPass Project Reflection**
+
+**Briefly summarize the DriverPass project. Who was the client? What type of system did they want you to design?** The DriverPass project was designed to help new drivers prepare for their DMV written and behind-the-wheel tests through advanced driving instruction. The client wanted a web-based system that allows users to take practice exams, schedule lessons, and track their progress. They also wanted the tests to be up to date with DMV policies.
+
+**What did you do particularly well?** I did well organizing the system design in a clear and structured way using diagrams and descriptions to make it easy for the development team and clientele to understand. This allowed them to see how different parts of the system connect and function together.
+
+**If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?** I would revise my diagrams to include more detail while keeping them simplistic, as I may have done too much in some parts and not enough in others. This would make the flow of actions and interactions easier to follow at a glance.
+
+**How did you interpret the user’s needs and implement them into your system design? Why is it so important to consider the user’s needs when designing?** I focused on the main features the user needed, like scheduling with instructors, test preparation, and progress tracking, and built the system around those functions. Considering the user’s needs is important because the system must be useful, easy to use, and actually solve their problems. It is also important to inform the client about limitations, for example, how none of this is achievable without having access to online servers via wifi/data.
+
+**How do you approach designing software? What techniques or strategies would you use in the future to analyze and design a system? **I start by understanding the problem and user requirements, then create diagrams to plan out the system before building it. In the future, I will continue using UML diagrams, breaking systems into smaller parts, and focusing on clear structure and organization. UML diagrams not only help me break down and plan out the program in a simple way, it will also help the team understand my vision of what I want.
